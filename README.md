@@ -38,7 +38,7 @@ Open the `codes/` folder in VS Code and select the `Python (contract-risk venv)`
 2. `RAG_retrieval.ipynb` is retrieval-only. It reads the existing Chroma collection, runs topic smoke checks, and automatically reads the synthetic test contract from `knowledge_base/` and compares its clauses with reference passages. It does not change the collection.
 3. `Final_API (1).ipynb` is an optional local retrieval API prototype. Its helper-generation cell writes `codes/retrieval.py` and `codes/api.py`; it does not create an LLM answer or risk score. The service can run locally with the command in that notebook. the api isnt ready yet
 
-**Ingestion caution:** the embedding/storage cell in the first notebook recomputes vectors and replaces records for the two reference PDFs. It can take several minutes, especially the first time while `BAAI/bge-m3` downloads. Do not rerun it just to inspect retrieval; use `RAG_retrieval.ipynb` instead. The Chroma folder is local persistent data and should not be deleted unless you intend to rebuild it.
+**Ingestion caution:** the embedding/storage cell in the first notebook recomputes vectors and replaces records for the two reference PDFs. It can take several minutes, especially the first time while `BAAI/bge-m3` downloads (30+mins dont). Do not rerun it just to inspect retrieval; use RAG_retrieval.ipynb instead. .The Chroma folder is local persistent data and should not be deleted unless you intend to rebuild it.
 
 ## Current dependencies
 
