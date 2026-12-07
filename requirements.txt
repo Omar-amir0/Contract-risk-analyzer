@@ -1,0 +1,10 @@
+# Core dependencies for the current notebooks and optional local retrieval API
+chromadb
+pymupdf
+sentence-transformers
+jupyter
+ipykernel
+fastapi
+uvicorn
+requests
+rank_bm25
